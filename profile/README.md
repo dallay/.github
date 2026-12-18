@@ -3,7 +3,7 @@
 > Building practical open source tools for AI workflows, developer systems, and automation that
 > ships.
 
-[![Corvus](https://img.shields.io/badge/flagship-corvus-111111?style=for-the-badge)](https://github.com/dallay/corvus)
+[![Cortex](https://img.shields.io/badge/flagship-cortex-111111?style=for-the-badge)](https://github.com/dallay/cortex)
 [![AgentSync](https://img.shields.io/badge/tool-agentsync-1f6feb?style=for-the-badge)](https://github.com/dallay/agentsync)
 [![Common Actions](https://img.shields.io/badge/platform-common--actions-2da44e?style=for-the-badge)](https://github.com/dallay/common-actions)
 
@@ -18,7 +18,7 @@ hold up outside the demo environment.
 
 | Project                                                      | What it is                                                                                                | Why it matters                                                                                                           |
 |--------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| [`corvus`](https://github.com/dallay/corvus)                 | An always-on AI agent platform for long-running orchestration workloads.                                  | This is the bigger platform direction: autonomous systems that can run with structure, context, and operational realism. |
+| [`cortex`](https://github.com/dallay/cortex)                   | A Rust AI infrastructure stack with Rook (routing), Huginn (coding agent), and Muninn (memory).            | It brings model routing, local coding agents, and agent memory together in one stack.                                     |
 | [`agentsync`](https://github.com/dallay/agentsync)           | A CLI for synchronizing AI agent instructions, commands, skills, and MCP config across coding assistants. | It solves a real ecosystem problem: too many tools, too many config formats, too much duplication.                       |
 | [`common-actions`](https://github.com/dallay/common-actions) | Shared GitHub Actions and reusable workflows for the Dallay ecosystem.                                    | It keeps CI/CD consistent, reduces copy-paste automation, and makes repos easier to scale.                               |
 
@@ -39,8 +39,8 @@ hold up outside the demo environment.
 
 ## Start here
 
-- Explore [`corvus`](https://github.com/dallay/corvus) if you care about agent platforms and
-  orchestration.
+- Explore [`cortex`](https://github.com/dallay/cortex) for model routing, local coding agents,
+  and agent memory.
 - Try [`agentsync`](https://github.com/dallay/agentsync) if you use multiple AI coding assistants
   and want one source of truth.
 - Adopt [`common-actions`](https://github.com/dallay/common-actions) if you want cleaner, reusable

@@ -7,7 +7,7 @@ permissions:
   pull-requests: write
 jobs:
   auto-merge:
-    uses: dallay/common-actions/.github/workflows/dependabot-auto-merge.yml@v2.9.3
+    uses: dallay/common-actions/.github/workflows/dependabot-auto-merge.yml@v2.9.7
     with:
       target: squash
       approve: true
